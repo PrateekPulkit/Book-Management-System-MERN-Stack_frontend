@@ -230,15 +230,13 @@ VITE ready
 Local: http://localhost:5173
 ```
 
----
-
 # 🌍 Live Deployment
 
 Frontend  
-https://mern-stack-client-app.vercel.app
+https://book-management-system-mern-stack-f-one.vercel.app/
 
 Backend  
-https://mern-stack-server-app-nischalaremanda.onrender.com
+https://book-management-system-mern-stack-backend.onrender.com
 
 ---
 
